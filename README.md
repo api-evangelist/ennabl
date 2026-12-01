@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Ennabl provides an AI-powered platform for insurance brokers and carriers, automating data integration, underwriting, and workflow tasks. The solution connects to agency management systems, CRM, e‑signature tools, and carrier portals, offering data cleaning, standardization, and predictive insights to improve efficiency and accuracy across the insurance value chain.
+Ennabl provides an AI‑driven platform for insurance brokers and carriers, automating data integration, policy renewal workflows, and analytics across agency networks. Their solution connects to agency management systems, CRM, e‑signature and carrier portals, delivering standardized data, loss‑run summaries, and automated renewal briefs to streamline underwriting and improve operational efficiency.
 
-**Areas:** Insurance · AI · Automation · Data Integration · Platform · Company
+**Areas:** Company · Insurance · AI · Automation · Data Integration · Brokerage
 
 ## Ennabl on APIs.io
 
 Everything profiled for Ennabl is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ennabl/](https://apis.io/providers/ennabl/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [ennabl API](https://apis.io/apis/ennabl/ennabl-api/) — AI‑driven platform for insurance brokers and carriers, automating data integration and policy workflows.
 
 ### Published properties
 
@@ -100,11 +104,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 13.2** — emerging · rubric 0.30.0 · scored 2026-12-01
+**Kin Score 14.1** — emerging · rubric 0.30.0 · scored 2026-12-01
 
 | Facet | Score |
 |---|---|
-| Discoverability | 55.4 |
+| Discoverability | 64.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
